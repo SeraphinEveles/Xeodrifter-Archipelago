@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Submarine",
+    "type": "toggle",
+    "img": "images/items/submarine.png",
+    "codes": "submarine"
+  },
+  {
+    "name": "Plane Shift",
+    "type": "toggle",
+    "img": "images/items/plane_shift.png",
+    "codes": "plane_shift"
+  },
+  {
+    "name": "Run",
+    "type": "toggle",
+    "img": "images/items/run.png",
+    "codes": "run"
+  },
+  {
+    "name": "Rocket",
+    "type": "toggle",
+    "img": "images/items/rocket.png",
+    "codes": "rocket"
+  },
+  {
+    "name": "Solar Flare",
+    "type": "toggle",
+    "img": "images/items/solar_flare.png",
+    "codes": "solar_flare"
+  },
+  {
+    "name": "Phaze",
+    "type": "toggle",
+    "img": "images/items/phaze.png",
+    "codes": "phaze"
+  },
+  {
+    "name": "Planet 1 (Top) Coordinates",
+    "type": "toggle",
+    "img": "images/items/planet1.png",
+    "codes": "planet1",
+    "initial_active_state": true
+  },
+  {
+    "name": "Planet 2 (Left) Coordinates",
+    "type": "toggle",
+    "img": "images/items/planet2.png",
+    "codes": "planet2"
+  },
+  {
+    "name": "Planet 3 (Right) Coordinates",
+    "type": "toggle",
+    "img": "images/items/planet3.png",
+    "codes": "planet3"
+  },
+  {
+    "name": "Planet 4 (Bottom) Coordinates",
+    "type": "toggle",
+    "img": "images/items/planet4.png",
+    "codes": "planet4"
+  },
+  {
+    "name": "Health Upgrade",
+    "type": "consumable",
+    "img": "images/items/health.png",
+    "codes": "health",
+    "max_quantity": 12,
+    "overlay_background": "#c0101420",
+    "overlay_font_size": 14
+  },
+  {
+    "name": "Gun Upgrade",
+    "type": "consumable",
+    "img": "images/items/gun.png",
+    "codes": "gun",
+    "max_quantity": 12,
+    "overlay_background": "#c0101420",
+    "overlay_font_size": 14
+  },
+  {
+    "name": "Warp Core (Final Boss beaten)",
+    "type": "toggle",
+    "img": "images/items/warp_core.png",
+    "codes": "warp_core"
+  },
+  {
+    "name": "Option: Combat Logic",
+    "type": "toggle",
+    "img": "images/items/combat.png",
+    "codes": "combat",
+    "initial_active_state": true
+  },
+  {
+    "name": "Option: Goal needs all bosses",
+    "type": "toggle",
+    "img": "images/items/all_bosses.png",
+    "codes": "all_bosses"
+  }
+]

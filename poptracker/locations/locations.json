@@ -1,0 +1,879 @@
+[
+  {
+    "name": "Planet 1",
+    "access_rules": [
+      "planet1"
+    ],
+    "children": [
+      {
+        "name": "Health near Ship (Back Plane)",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 1348,
+            "y": 748
+          },
+          {
+            "map": "all",
+            "x": 674,
+            "y": 434
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift"
+        ]
+      },
+      {
+        "name": "Health above the Climb (Back Plane)",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 1788,
+            "y": 148
+          },
+          {
+            "map": "all",
+            "x": 894,
+            "y": 134
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift"
+        ]
+      },
+      {
+        "name": "Health in West Water Shaft",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 104,
+            "y": 768
+          },
+          {
+            "map": "all",
+            "x": 52,
+            "y": 444
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine"
+        ]
+      },
+      {
+        "name": "Health in Upper East Cave",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 3368,
+            "y": 272
+          },
+          {
+            "map": "all",
+            "x": 1684,
+            "y": 196
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket"
+        ]
+      },
+      {
+        "name": "Gun in Back Plane Water Tunnel",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 700,
+            "y": 1084
+          },
+          {
+            "map": "all",
+            "x": 350,
+            "y": 602
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift"
+        ]
+      },
+      {
+        "name": "Gun over the Lava",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 2272,
+            "y": 984
+          },
+          {
+            "map": "all",
+            "x": 1136,
+            "y": 552
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,run",
+          "submarine,rocket",
+          "submarine,phaze"
+        ]
+      },
+      {
+        "name": "Gun behind Solar Door",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 2928,
+            "y": 272
+          },
+          {
+            "map": "all",
+            "x": 1464,
+            "y": 196
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket,solar_flare",
+          "submarine,plane_shift,rocket,phaze"
+        ]
+      },
+      {
+        "name": "First Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 564,
+            "y": 248
+          },
+          {
+            "map": "all",
+            "x": 282,
+            "y": 184
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ]
+      },
+      {
+        "name": "East Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet1",
+            "x": 3264,
+            "y": 596
+          },
+          {
+            "map": "all",
+            "x": 1632,
+            "y": 358
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Planet 2",
+    "access_rules": [
+      "planet2"
+    ],
+    "children": [
+      {
+        "name": "Health across the Lava",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 4612,
+            "y": 712
+          },
+          {
+            "map": "all",
+            "x": 4510,
+            "y": 416
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,run",
+          "submarine,rocket",
+          "submarine,phaze"
+        ]
+      },
+      {
+        "name": "Health in Back Plane Water Tunnel",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 3492,
+            "y": 1776
+          },
+          {
+            "map": "all",
+            "x": 3950,
+            "y": 948
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift"
+        ]
+      },
+      {
+        "name": "Health at Bottom of the Slope",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 2504,
+            "y": 1288
+          },
+          {
+            "map": "all",
+            "x": 3456,
+            "y": 704
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine"
+        ]
+      },
+      {
+        "name": "Gun above the Water Shaft (Back Plane)",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 3396,
+            "y": 464
+          },
+          {
+            "map": "all",
+            "x": 3902,
+            "y": 292
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift"
+        ]
+      },
+      {
+        "name": "Gun in West Tunnel (Back Plane)",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 1956,
+            "y": 1432
+          },
+          {
+            "map": "all",
+            "x": 3182,
+            "y": 776
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift"
+        ]
+      },
+      {
+        "name": "Gun behind Solar Door near West Boss",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 144,
+            "y": 1668
+          },
+          {
+            "map": "all",
+            "x": 2276,
+            "y": 894
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,solar_flare",
+          "submarine,phaze"
+        ]
+      },
+      {
+        "name": "Gun behind Solar Doors near North Boss",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 1772,
+            "y": 112
+          },
+          {
+            "map": "all",
+            "x": 3090,
+            "y": 116
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket,solar_flare",
+          "submarine,plane_shift,rocket,phaze"
+        ]
+      },
+      {
+        "name": "West Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 908,
+            "y": 1300
+          },
+          {
+            "map": "all",
+            "x": 2658,
+            "y": 710
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine"
+        ]
+      },
+      {
+        "name": "North Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet2",
+            "x": 1012,
+            "y": 220
+          },
+          {
+            "map": "all",
+            "x": 2710,
+            "y": 170
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket,[$power|3]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Planet 3",
+    "access_rules": [
+      "planet3"
+    ],
+    "children": [
+      {
+        "name": "Health in Sealed Pocket (Back Plane)",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 2624,
+            "y": 604
+          },
+          {
+            "map": "all",
+            "x": 1312,
+            "y": 1408
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,phaze"
+        ]
+      },
+      {
+        "name": "Health atop the East Shaft",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 3028,
+            "y": 240
+          },
+          {
+            "map": "all",
+            "x": 1514,
+            "y": 1226
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,rocket"
+        ]
+      },
+      {
+        "name": "Health behind Solar Door",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 4164,
+            "y": 1080
+          },
+          {
+            "map": "all",
+            "x": 2082,
+            "y": 1646
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,run,solar_flare",
+          "submarine,plane_shift,rocket,solar_flare",
+          "submarine,plane_shift,phaze"
+        ]
+      },
+      {
+        "name": "Gun behind Solar Door near Ship",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 112,
+            "y": 732
+          },
+          {
+            "map": "all",
+            "x": 56,
+            "y": 1472
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,solar_flare",
+          "plane_shift,phaze"
+        ]
+      },
+      {
+        "name": "Gun atop the West Shaft (Back Plane)",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 2056,
+            "y": 124
+          },
+          {
+            "map": "all",
+            "x": 1028,
+            "y": 1168
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,rocket"
+        ]
+      },
+      {
+        "name": "Gun behind Solar Door near Far Boss",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 476,
+            "y": 1800
+          },
+          {
+            "map": "all",
+            "x": 238,
+            "y": 2006
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket,solar_flare",
+          "submarine,plane_shift,rocket,phaze"
+        ]
+      },
+      {
+        "name": "Far Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 1272,
+            "y": 2272
+          },
+          {
+            "map": "all",
+            "x": 636,
+            "y": 2242
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,run,[$power|2]",
+          "submarine,plane_shift,rocket,[$power|2]",
+          "submarine,plane_shift,phaze,[$power|2]"
+        ]
+      },
+      {
+        "name": "Warp Core Thief",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 1692,
+            "y": 1064
+          },
+          {
+            "map": "all",
+            "x": 836,
+            "y": 1638
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,rocket,phaze,[$power|6]"
+        ]
+      },
+      {
+        "name": "Final Boss",
+        "chest_unopened_img": "images/checks/final.png",
+        "chest_opened_img": "images/checks/final_done.png",
+        "access_rules": [
+          "plane_shift,rocket,phaze,[$power|6],$goal_bosses"
+        ],
+        "map_locations": [
+          {
+            "map": "planet3",
+            "x": 1772,
+            "y": 1064,
+            "shape": "diamond"
+          },
+          {
+            "map": "all",
+            "x": 896,
+            "y": 1638,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Warp Core",
+            "item_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Planet 4",
+    "access_rules": [
+      "planet4"
+    ],
+    "children": [
+      {
+        "name": "Health in West Water Cave",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet4",
+            "x": 112,
+            "y": 960
+          },
+          {
+            "map": "all",
+            "x": 2260,
+            "y": 1586
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine"
+        ]
+      },
+      {
+        "name": "Health in Sealed Pocket (Back Plane)",
+        "chest_unopened_img": "images/checks/health.png",
+        "chest_opened_img": "images/checks/health_done.png",
+        "map_locations": [
+          {
+            "map": "planet4",
+            "x": 1492,
+            "y": 612
+          },
+          {
+            "map": "all",
+            "x": 2950,
+            "y": 1412
+          }
+        ],
+        "sections": [
+          {
+            "name": "Health Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,phaze"
+        ]
+      },
+      {
+        "name": "Gun in East Water Cave",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet4",
+            "x": 984,
+            "y": 960
+          },
+          {
+            "map": "all",
+            "x": 2696,
+            "y": 1586
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine"
+        ]
+      },
+      {
+        "name": "Gun in Sealed Pocket (Back Plane)",
+        "chest_unopened_img": "images/checks/gun.png",
+        "chest_opened_img": "images/checks/gun_done.png",
+        "map_locations": [
+          {
+            "map": "planet4",
+            "x": 1028,
+            "y": 612
+          },
+          {
+            "map": "all",
+            "x": 2718,
+            "y": 1412
+          }
+        ],
+        "sections": [
+          {
+            "name": "Gun Pickup",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "plane_shift,phaze"
+        ]
+      },
+      {
+        "name": "Boss",
+        "chest_unopened_img": "images/checks/boss.png",
+        "chest_opened_img": "images/checks/boss_done.png",
+        "map_locations": [
+          {
+            "map": "planet4",
+            "x": 4068,
+            "y": 232
+          },
+          {
+            "map": "all",
+            "x": 4238,
+            "y": 1222
+          }
+        ],
+        "sections": [
+          {
+            "name": "Boss",
+            "item_count": 1
+          }
+        ],
+        "access_rules": [
+          "submarine,plane_shift,rocket,solar_flare,[$power|4]",
+          "plane_shift,rocket,phaze,[$power|4]"
+        ]
+      }
+    ]
+  }
+]

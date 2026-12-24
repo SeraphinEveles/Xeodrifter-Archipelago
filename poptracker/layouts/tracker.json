@@ -1,0 +1,218 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#0e0f18",
+    "content": {
+      "type": "dock",
+      "content": [
+        {
+          "type": "array",
+          "dock": "left",
+          "orientation": "vertical",
+          "content": [
+            {
+              "type": "group",
+              "header": "Abilities",
+              "content": {
+                "type": "itemgrid",
+                "item_size": "48,48",
+                "item_margin": "4,4",
+                "h_alignment": "center",
+                "rows": [
+                  [
+                    "submarine",
+                    "plane_shift",
+                    "run"
+                  ],
+                  [
+                    "rocket",
+                    "solar_flare",
+                    "phaze"
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "group",
+              "header": "Planets",
+              "content": {
+                "type": "itemgrid",
+                "item_size": "48,48",
+                "item_margin": "4,4",
+                "h_alignment": "center",
+                "rows": [
+                  [
+                    "planet1",
+                    "planet2"
+                  ],
+                  [
+                    "planet3",
+                    "planet4"
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "group",
+              "header": "Upgrades",
+              "content": {
+                "type": "itemgrid",
+                "item_size": "48,48",
+                "item_margin": "4,4",
+                "h_alignment": "center",
+                "rows": [
+                  [
+                    "health",
+                    "gun",
+                    "warp_core"
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "group",
+              "header": "Seed Options",
+              "content": {
+                "type": "itemgrid",
+                "item_size": "32,32",
+                "item_margin": "4,4",
+                "h_alignment": "center",
+                "rows": [
+                  [
+                    "combat",
+                    "all_bosses"
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "group",
+              "header": "Pinned",
+              "content": {
+                "type": "recentpins",
+                "style": "wrapped",
+                "compact": true
+              }
+            }
+          ]
+        },
+        {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Planet 1 (Top)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "planet1"
+                ]
+              }
+            },
+            {
+              "title": "Planet 2 (Left)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "planet2"
+                ]
+              }
+            },
+            {
+              "title": "Planet 3 (Right)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "planet3"
+                ]
+              }
+            },
+            {
+              "title": "Planet 4 (Bottom)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "planet4"
+                ]
+              }
+            },
+            {
+              "title": "All Planets",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "all"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tracker_broadcast": {
+    "type": "array",
+    "orientation": "horizontal",
+    "background": "#0e0f18",
+    "content": [
+      {
+        "type": "group",
+        "header": "Abilities",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40,40",
+          "item_margin": "4,4",
+          "h_alignment": "center",
+          "rows": [
+            [
+              "submarine",
+              "plane_shift",
+              "run"
+            ],
+            [
+              "rocket",
+              "solar_flare",
+              "phaze"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Planets",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40,40",
+          "item_margin": "4,4",
+          "h_alignment": "center",
+          "rows": [
+            [
+              "planet1",
+              "planet2"
+            ],
+            [
+              "planet3",
+              "planet4"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Upgrades",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40,40",
+          "item_margin": "4,4",
+          "h_alignment": "center",
+          "rows": [
+            [
+              "health",
+              "gun",
+              "warp_core"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

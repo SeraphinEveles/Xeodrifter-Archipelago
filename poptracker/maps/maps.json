@@ -1,0 +1,32 @@
+[
+  {
+    "name": "planet1",
+    "location_size": 52,
+    "location_border_thickness": 6,
+    "img": "images/maps/planet1.png"
+  },
+  {
+    "name": "planet2",
+    "location_size": 52,
+    "location_border_thickness": 6,
+    "img": "images/maps/planet2.png"
+  },
+  {
+    "name": "planet3",
+    "location_size": 52,
+    "location_border_thickness": 6,
+    "img": "images/maps/planet3.png"
+  },
+  {
+    "name": "planet4",
+    "location_size": 52,
+    "location_border_thickness": 6,
+    "img": "images/maps/planet4.png"
+  },
+  {
+    "name": "all",
+    "location_size": 44,
+    "location_border_thickness": 5,
+    "img": "images/maps/all.png"
+  }
+]

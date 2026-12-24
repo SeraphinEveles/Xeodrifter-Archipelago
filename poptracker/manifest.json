@@ -1,0 +1,18 @@
+{
+  "name": "Xeodrifter Archipelago",
+  "game_name": "Xeodrifter",
+  "package_uid": "xeodrifter_ap",
+  "package_version": "0.1.0",
+  "platform": "pc",
+  "author": "",
+  "min_poptracker_version": "0.26.2",
+  "target_poptracker_version": "0.36.0",
+  "variants": {
+    "standard": {
+      "display_name": "Map Tracker",
+      "flags": [
+        "ap"
+      ]
+    }
+  }
+}
