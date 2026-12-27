@@ -14,7 +14,6 @@ Get these from the [Releases page](https://github.com/SeraphinEveles/Xeodrifter-
 | `xeodrifter.apworld` | The Archipelago world and client |
 | `Xeodrifter.yaml` | Options template |
 | `xeodrifter-poptracker.zip` | PopTracker pack with maps and auto-tracking |
-| `DOCUMENTATION.md` | Setup, options, logic and what every check needs |
 
 The [documentation](DOCUMENTATION.md) has the full details. This page is the short version.
 
