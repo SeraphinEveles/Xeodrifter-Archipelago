@@ -3,7 +3,7 @@
 AP implementation of Xeodrifter made using Claude AI
 
 An [Archipelago](https://archipelago.gg) world for the Steam version of Xeodrifter, with a client and a PopTracker
-pack. **This is a beta**, so expect some rough edges and please report what you find.
+pack.
 
 ## Downloads
 
@@ -14,6 +14,9 @@ Get these from the [Releases page](https://github.com/SeraphinEveles/Xeodrifter-
 | `xeodrifter.apworld` | The Archipelago world and client |
 | `Xeodrifter.yaml` | Options template |
 | `xeodrifter-poptracker.zip` | PopTracker pack with maps and auto-tracking |
+| `DOCUMENTATION.md` | Setup, options, logic and what every check needs |
+
+The [documentation](DOCUMENTATION.md) has the full details. This page is the short version.
 
 ## What gets shuffled
 
@@ -28,7 +31,9 @@ Get these from the [Releases page](https://github.com/SeraphinEveles/Xeodrifter-
 | `goal` | `final_boss` | Beat the final boss, or beat the other seven as well (`all_bosses`) |
 | `planet_locks` | `true` | Planets 2, 3 and 4 stay locked until you find their coordinates |
 | `starting_ability` | `random_opener` | Start with Submarine or Plane Shift at random, one you choose, or none |
-| `combat_logic` | `true` | Expect a few health or gun upgrades before the tougher bosses |
+| `combat_logic` | `true` | Expect health and gun upgrades before the later bosses |
+
+Crossing a lava pool always needs Run in logic.
 
 ## Setup
 

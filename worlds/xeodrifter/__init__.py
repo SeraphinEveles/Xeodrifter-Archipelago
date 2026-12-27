@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from BaseClasses import CollectionState, Item, ItemClassification, Location, Region, Tutorial
+from BaseClasses import CollectionState, Item, ItemClassification, Location, LocationProgressType, Region, Tutorial
 from worlds.AutoWorld import WebWorld, World
 from worlds.LauncherComponents import Component, Type, components, launch
 
@@ -59,8 +59,8 @@ class XeodrifterWorld(World):
             self.opener = {StartingAbility.option_submarine: SUB, StartingAbility.option_plane_shift: PLANE}.get(
                 choice.value) or self.random.choice((SUB, PLANE))
             self.push_precollected(self.create_item(self.opener))
-        if self.multiworld.players == 1 and self.options.planet_locks and self.opener != SUB:
-            # Alone, with nobody else's checks to lean on, the fill needs Submarine early to be sure to succeed.
+        if self.opener is None or (self.multiworld.players == 1 and self.options.planet_locks and self.opener != SUB):
+            # With so few checks open at the start, the fill needs Submarine early to be sure to succeed.
             self.multiworld.early_items[self.player][SUB] = 1
         self.push_precollected(self.create_item(PLANET_ITEMS[1]))
         if not self.options.planet_locks:
@@ -110,6 +110,25 @@ class XeodrifterWorld(World):
         final = XeodrifterLocation(self.player, "Final Boss", None, self.get_region(PLANETS[THIEF.planet]))
         final.place_locked_item(self.create_item(VICTORY))
         final.parent_region.locations.append(final)
+
+    def pre_fill(self) -> None:
+        # Alone with no starting ability, the first two checks open one at a time. If the second holds something that
+        # opens nothing, the seed runs dry.
+        if self.multiworld.players > 1 or self.opener is not None or not self.options.planet_locks:
+            return
+        spot = self.get_location("Planet 1: Health in West Water Shaft")
+        keys = [item for item in self.multiworld.itempool if item.player == self.player
+                and item.name in (PLANE, PLANET_ITEMS[2], PLANET_ITEMS[4])]
+        if keys and spot.item is None and spot.progress_type != LocationProgressType.EXCLUDED:
+            item = self.random.choice(keys)
+            self.multiworld.itempool.remove(item)
+            spot.place_locked_item(item)
+
+    def fill_hook(self, progitempool: list[Item], usefulitempool: list[Item], filleritempool: list[Item],
+                  fill_locations: list[Location]) -> None:
+        # The fill works from the end of the list and has the most room at the beginning, so place the upgrades that
+        # combat logic counts first and leave the abilities to fit around them.
+        progitempool.sort(key=lambda item: item.player == self.player and item.name in (HEALTH_UPGRADE, GUN_UPGRADE))
 
     def can_do(self, state: CollectionState, check: Check) -> bool:
         if self.options.combat_logic and check.power \

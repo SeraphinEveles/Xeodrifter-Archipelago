@@ -22,7 +22,7 @@ class Goal(Choice):
 
 
 class CombatLogic(DefaultOnToggle):
-    """Expect a few health or gun upgrades before the tougher bosses.
+    """Expect health or gun upgrades before the tougher bosses: more of them for each later boss.
 
     Turn this off if you are happy to fight any boss with the starting gun and three health."""
     display_name = "Combat Logic"

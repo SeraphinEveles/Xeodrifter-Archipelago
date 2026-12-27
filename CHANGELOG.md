@@ -1,5 +1,37 @@
 # Changelog
 
+## v1.0.0 (2026-12-26)
+
+Xeodrifter for Archipelago is out of beta.
+
+### Logic
+- **Lava pools always need Run.** Rocket and Phaze no longer count as ways across, which affects 12 checks on all four planets, plus the Final Boss. Before this, a few checks could expect very fast Phaze presses or taking damage.
+- **Later bosses are pushed further back.** With combat logic on, they now expect more health and gun upgrades:
+
+| Boss | Before | Now |
+|---|---|---|
+| Planet 3: Far Boss | 2 | 4 |
+| Planet 2: North Boss | 3 | 6 |
+| Planet 4: Boss | 4 | 8 |
+| Warp Core Thief and Final Boss | 6 | 10 |
+
+### Generation
+- Seeds with `starting_ability: none` now place Submarine early in every case, and solo ones get a useful second check. This avoids seeds that could fail to generate.
+
+### PopTracker pack
+- Updated to match the new logic.
+
+### Documentation
+- Added `DOCUMENTATION.md`, covering setup, options, logic and what every check needs.
+
+### Updating
+- Finish your current seed first. The new logic applies to seeds generated with 1.0.0.
+- Update the apworld, the yaml and the tracker together.
+
+### Known issues
+- **The game runs too fast on monitors above 60 Hz.** This is the game itself. In windowed mode (Alt+Enter), turn on **View > Throttle**. You may need to do this each launch.
+- The tracker does not switch map tabs as you travel between planets.
+
 ## v0.1 - Beta (2026-12-24)
 
 First public beta of Xeodrifter for Archipelago.
