@@ -66,6 +66,9 @@ gold, which is a spoiler if you want to find them yourself.
 `python tools/build.py` packs everything into `dist/`. The world's source is in `worlds/xeodrifter` and the tracker's is
 in `poptracker`.
 
+PopTracker reads `tracker/versions.json` to offer updates. When you release a new tracker, add its version, download link
+and SHA-256 there.
+
 ## Credits
 
 Xeodrifter is by Renegade Kid. The map and icon art in the PopTracker pack comes from the game and belongs to its

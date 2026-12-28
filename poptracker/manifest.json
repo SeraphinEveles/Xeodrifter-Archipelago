@@ -7,6 +7,7 @@
   "author": "",
   "min_poptracker_version": "0.26.2",
   "target_poptracker_version": "0.36.0",
+  "versions_url": "https://raw.githubusercontent.com/SeraphinEveles/Xeodrifter-Archipelago/main/tracker/versions.json",
   "variants": {
     "standard": {
       "display_name": "Map Tracker",

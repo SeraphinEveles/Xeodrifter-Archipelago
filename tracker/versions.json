@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "package_version": "1.0.0",
+      "download_url": "https://github.com/SeraphinEveles/Xeodrifter-Archipelago/releases/download/pt1.0.0/xeodrifter-poptracker.zip",
+      "sha256": "a8ebef96fe10936497badf9dbc3d93d45bb0e3aa12e5f4d7fec5e9f1f82391af",
+      "changelog": [
+        "Lava pools now need Run, matching the 1.0.0 apworld.",
+        "Later bosses expect more upgrades when combat logic is on."
+      ]
+    }
+  ]
+}
