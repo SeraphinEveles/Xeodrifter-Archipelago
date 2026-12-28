@@ -70,3 +70,7 @@ in `poptracker`.
 
 Xeodrifter is by Renegade Kid. The map and icon art in the PopTracker pack comes from the game and belongs to its
 owners. This is an unofficial fan project, and you need your own copy of the game to play.
+
+## License
+
+The code is under the [MIT License](LICENSE). The game art in the PopTracker pack is not covered by it.
