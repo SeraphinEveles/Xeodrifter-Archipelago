@@ -56,3 +56,12 @@ class TestLavaNeedsRun(XeodrifterTest):
         self.collect_by_name("Run")
         for name in self.lava:
             self.assertTrue(self.can_reach_location(name), name)
+
+
+class TestUniversalTracker(XeodrifterTest):
+    def test_upgrades_count_only_when_tracking(self) -> None:
+        for name in ("Health Upgrade", "Gun Upgrade"):
+            self.assertFalse(self.world.create_item(name).advancement)
+        self.multiworld.generation_is_fake = True
+        for name in ("Health Upgrade", "Gun Upgrade"):
+            self.assertTrue(self.world.create_item(name).advancement)

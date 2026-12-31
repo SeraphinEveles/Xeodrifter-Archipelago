@@ -71,7 +71,10 @@ class XeodrifterWorld(World):
         if name == VICTORY:
             return XeodrifterItem(name, ItemClassification.progression, None, self.player)
         if name in (HEALTH_UPGRADE, GUN_UPGRADE):
-            kind = ItemClassification.useful
+            # Universal Tracker rebuilds the items a player has with this. Any upgrade helps in a fight, so let it count
+            # them all and not only the ones that the seed was generated around.
+            tracking = getattr(self.multiworld, "generation_is_fake", False)
+            kind = ItemClassification.progression if tracking else ItemClassification.useful
         elif name == REFILL:
             kind = ItemClassification.filler
         else:

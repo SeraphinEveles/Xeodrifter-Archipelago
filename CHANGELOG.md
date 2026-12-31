@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.1 (2026-12-31)
+
+### Archipelago world and client
+- Universal Tracker now counts every health and gun upgrade you have. Before, it only counted 10 of them, so it could say you were not in go mode when you were.
+
+### PopTracker pack
+- The planet icons and the headings on the All Planets tab now say where each planet is: Top, Left, Right or Bottom.
+- The pack can now tell you when a new version is out.
+
 ## v1.0.0 (2026-12-26)
 
 Xeodrifter for Archipelago is out of beta.
