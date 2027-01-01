@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "package_version": "1.0.1",
+      "download_url": "https://github.com/SeraphinEveles/Xeodrifter-Archipelago/releases/download/pt1.0.1/xeodrifter-poptracker.zip",
+      "sha256": "2b80cf331dbf7e52fdb3c3543d819265067cc9ab589ec4a5ecac0c55d8ff7ea2",
+      "changelog": [
+        "Planet icons and All Planets headings now say Top, Left, Right or Bottom.",
+        "The pack can now tell you when a new version is out."
+      ]
+    },
+    {
       "package_version": "1.0.0",
       "download_url": "https://github.com/SeraphinEveles/Xeodrifter-Archipelago/releases/download/pt1.0.0/xeodrifter-poptracker.zip",
       "sha256": "a8ebef96fe10936497badf9dbc3d93d45bb0e3aa12e5f4d7fec5e9f1f82391af",
