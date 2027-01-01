@@ -69,6 +69,12 @@ in `poptracker`.
 PopTracker reads `tracker/versions.json` to offer updates. When you release a new tracker, add its version, download link
 and SHA-256 there.
 
+## AI disclosure
+
+This project was made with the help of AI. The Claude AI assistant by Anthropic helped analyze the game and write the
+world, the client, the tracker, the documentation and the changelog. The work was directed, tested in the game and
+approved by the project owner. Not every option has been tested on every setup, so please report problems as issues.
+
 ## Credits
 
 Xeodrifter is by Renegade Kid. The map and icon art in the PopTracker pack comes from the game and belongs to its
